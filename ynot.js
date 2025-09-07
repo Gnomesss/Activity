@@ -16,7 +16,7 @@ const car = {
 const {brand, model, year, } = car;
 const {name, age} = car.owner
 console.log("Car: ", brand, model, `(${year})`);
-console.log("Owner: ", name,",", "Age: ", age )
+console.log("Owner: ", `${name},`, "Age: ", age )
 
 const grades = [75, 80, 90];
 const updatedGrades = grades.map(grade => grade + 5);
